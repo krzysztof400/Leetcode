@@ -13,7 +13,9 @@ private:
     int capacity;
 
 public:
-    LFUCache(int cap) : capacity(cap) {}
+    LFUCache(int cap) : capacity(cap) {
+        val.reserve(capacity);
+    }
     
     int get(int key) {
         auto pos = val.find(key);
