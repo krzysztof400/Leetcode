@@ -2,7 +2,7 @@ class LFUCache {
 
 struct Info {
     int freq;
-    int realValue;
+    int value;
     list<int>::iterator it;
 };
 
@@ -18,13 +18,12 @@ public:
     
     int get(int key) {
         if(val.find(key) == val.end()) return -1;
-        auto [freq, value, it] = val[key];
+        auto& [freq, value, it] = val[key];
         ++freq;
         LRU[freq].splice(LRU[freq].end(), LRU[freq-1], it);
         if(freq-1 == minFreq && LRU[freq-1].empty()) {
             ++minFreq;
         }
-        val[key].freq++;
         return value;
     }
     
@@ -39,14 +38,13 @@ public:
             val[key] = {1, value, prev(LRU[1].end(), 1)};
         }
         else {
-            auto [freq, oldValue, it] = val[key];
+            auto& [freq, oldValue, it] = val[key];
             ++freq;
             LRU[freq].splice(LRU[freq].end(), LRU[freq-1], it);
             if(freq-1 == minFreq && LRU[freq-1].empty()) {
                 ++minFreq;
             }
-            val[key].freq++;
-            val[key].realValue = value;
+            oldValue = value;
         }
 
     }
