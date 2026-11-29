@@ -10,19 +10,22 @@ private:
     unordered_map<int, Info> val; // key->val,place in list 
     unordered_map<int, list<int>> LRU; // freq -> LRU list
     int minFreq=0;
-    
     int capacity;
 
 public:
     LFUCache(int cap) : capacity(cap) {}
     
     int get(int key) {
-        if(val.find(key) == val.end()) return -1;
-        auto& [freq, value, it] = val[key];
+        auto pos = val.find(key);
+        if(pos == val.end()) return -1;
+        auto& [freq, value, it] = pos->second;
         ++freq;
         LRU[freq].splice(LRU[freq].end(), LRU[freq-1], it);
-        if(freq-1 == minFreq && LRU[freq-1].empty()) {
-            ++minFreq;
+        if(LRU[freq-1].empty()) {
+            LRU.erase(freq-1);
+            if (freq-1 == minFreq) {
+                ++minFreq;
+            }
         }
         return value;
     }
@@ -41,8 +44,11 @@ public:
             auto& [freq, oldValue, it] = val[key];
             ++freq;
             LRU[freq].splice(LRU[freq].end(), LRU[freq-1], it);
-            if(freq-1 == minFreq && LRU[freq-1].empty()) {
-                ++minFreq;
+            if(LRU[freq-1].empty()) {
+                LRU.erase(freq-1);
+                if (freq-1 == minFreq) {
+                    ++minFreq;
+                }
             }
             oldValue = value;
         }
