@@ -15,13 +15,16 @@ public:
     }
     
     bool remove(int val) {
-        if(valToKey.find(val) != valToKey.end()) {
-            int key = valToKey[val];
+        auto it = valToKey.find(val);
+        if(it != valToKey.end()) {
+            int key = it->second;
             int exchangedVal = values.back();
+
             values[key] = exchangedVal;
             valToKey[exchangedVal] = key;
+
             values.pop_back();
-            valToKey.erase(val);
+            valToKey.erase(it);
             return true;
         }
         return false;
