@@ -28,8 +28,7 @@ public:
     }
     
     int getRandom() {
-        int randomNum = rand() % values.size();
-        return values[randomNum];
+        return values[rand() % values.size()];
     }
 };
 
