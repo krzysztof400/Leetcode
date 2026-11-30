@@ -7,7 +7,7 @@ public:
     
     bool insert(int val) {
         if(valToKey.find(val) == valToKey.end()) {
-            values.push_back(val);
+            values.emplace_back(val);
             valToKey[val] = values.size()-1;
             return true;
         }
@@ -17,8 +17,9 @@ public:
     bool remove(int val) {
         if(valToKey.find(val) != valToKey.end()) {
             int key = valToKey[val];
-            values[key] = values.back();
-            valToKey[values.back()] = key;
+            int exchangedVal = values.back();
+            values[key] = exchangedVal;
+            valToKey[exchangedVal] = key;
             values.pop_back();
             valToKey.erase(val);
             return true;
