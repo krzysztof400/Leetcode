@@ -6,8 +6,9 @@ public:
     RandomizedSet() {}
     
     bool insert(int val) {
-        if(valToKey.emplace(val, values.size()).second) {
+        if(valToKey.find(val) == valToKey.end()) {
             values.emplace_back(val);
+            valToKey[val] = values.size()-1;
             return true;
         }
         return false;
