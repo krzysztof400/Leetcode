@@ -14,6 +14,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | [0084-largest-rectangle-in-histogram](https://github.com/krzysztof400/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/krzysztof400/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0300-longest-increasing-subsequence](https://github.com/krzysztof400/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+| [0312-burst-balloons](https://github.com/krzysztof400/Leetcode/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/krzysztof400/Leetcode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/krzysztof400/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/krzysztof400/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
@@ -112,6 +113,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | ------- |
 | [0042-trapping-rain-water](https://github.com/krzysztof400/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0300-longest-increasing-subsequence](https://github.com/krzysztof400/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+| [0312-burst-balloons](https://github.com/krzysztof400/Leetcode/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/krzysztof400/Leetcode/tree/master/0322-coin-change) |
 ## Knapsack Problem
 |  |
