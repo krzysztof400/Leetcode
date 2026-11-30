@@ -19,6 +19,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | [0347-top-k-frequent-elements](https://github.com/krzysztof400/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/krzysztof400/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0560-subarray-sum-equals-k](https://github.com/krzysztof400/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/krzysztof400/Leetcode/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [2126-destroying-asteroids](https://github.com/krzysztof400/Leetcode/tree/master/2126-destroying-asteroids) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/krzysztof400/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3689-maximum-total-subarray-value-i](https://github.com/krzysztof400/Leetcode/tree/master/3689-maximum-total-subarray-value-i) |
@@ -115,6 +116,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | [0300-longest-increasing-subsequence](https://github.com/krzysztof400/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0312-burst-balloons](https://github.com/krzysztof400/Leetcode/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/krzysztof400/Leetcode/tree/master/0322-coin-change) |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/krzysztof400/Leetcode/tree/master/1039-minimum-score-triangulation-of-polygon) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -213,4 +215,12 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/krzysztof400/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
+## Triangulation
+|  |
+| ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/krzysztof400/Leetcode/tree/master/1039-minimum-score-triangulation-of-polygon) |
+## Polygons
+|  |
+| ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/krzysztof400/Leetcode/tree/master/1039-minimum-score-triangulation-of-polygon) |
 <!---LeetCode Topics End-->
