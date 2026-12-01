@@ -2,16 +2,12 @@ class Solution {
 public:
     vector<int> busiestServers(int k, vector<int>& arrival, vector<int>& load) {
         int n = arrival.size();
-        vector<int> servers(k, 0);
-
+        vector<int> serverUsage(k, 0);
         set<int> available;
         for(int i = 0;i<k; ++i) {
             available.insert(i);
         }
         priority_queue<pair<int, int>, vector<pair<int, int>>, greater<pair<int, int>>> busy;
-
-
-        vector<int> serverUsage(k, 0);
         int time=0;
         for(int i = 0; i<n; ++i) {
             time = arrival[i];
