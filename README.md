@@ -18,6 +18,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | [0322-coin-change](https://github.com/krzysztof400/Leetcode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/krzysztof400/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/krzysztof400/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
+| [0528-random-pick-with-weight](https://github.com/krzysztof400/Leetcode/tree/master/0528-random-pick-with-weight) |
 | [0560-subarray-sum-equals-k](https://github.com/krzysztof400/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/krzysztof400/Leetcode/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/krzysztof400/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -41,6 +42,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/krzysztof400/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0412-fizz-buzz](https://github.com/krzysztof400/Leetcode/tree/master/0412-fizz-buzz) |
+| [0528-random-pick-with-weight](https://github.com/krzysztof400/Leetcode/tree/master/0528-random-pick-with-weight) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/krzysztof400/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Two Pointers
 |  |
@@ -149,6 +151,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/krzysztof400/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+| [0528-random-pick-with-weight](https://github.com/krzysztof400/Leetcode/tree/master/0528-random-pick-with-weight) |
 | [0981-time-based-key-value-store](https://github.com/krzysztof400/Leetcode/tree/master/0981-time-based-key-value-store) |
 ## Ordered Set
 |  |
@@ -178,6 +181,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 ## Prefix Sum
 |  |
 | ------- |
+| [0528-random-pick-with-weight](https://github.com/krzysztof400/Leetcode/tree/master/0528-random-pick-with-weight) |
 | [0560-subarray-sum-equals-k](https://github.com/krzysztof400/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 ## Stack
 |  |
@@ -219,6 +223,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/krzysztof400/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
+| [0528-random-pick-with-weight](https://github.com/krzysztof400/Leetcode/tree/master/0528-random-pick-with-weight) |
 ## Triangulation
 |  |
 | ------- |
