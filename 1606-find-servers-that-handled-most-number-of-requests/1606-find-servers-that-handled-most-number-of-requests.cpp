@@ -5,29 +5,27 @@ public:
         vector<int> serverUsage(k, 0);
         set<int> available;
         for(int i = 0;i<k; ++i) {
-            available.insert(i);
+            available.emplace_hint(available.end(), i);
         }
         priority_queue<pair<int, int>, vector<pair<int, int>>, greater<pair<int, int>>> busy;
-        int time=0;
         for(int i = 0; i<n; ++i) {
-            time = arrival[i];
+            const int time = arrival[i];
             while(!busy.empty() && busy.top().first <= time) {
                 available.insert(busy.top().second);
                 busy.pop();
             }
+
             if(available.empty()) continue;
+
             auto it = available.lower_bound(i%k);
             if(it == available.end()) {
                 it = available.begin();
             }
             busy.emplace(time+load[i], *it);
             serverUsage[*it]++;
-            available.erase(*it);
-            // for(int x:servers) {
-            //     cout << x <<", ";
-            // }
-            // cout << "time: " << time << endl;
+            available.erase(it);
         }
+
         vector<int> res;
         int maxUsage = -1;
         for(int i = 0; i<k; ++i) {
