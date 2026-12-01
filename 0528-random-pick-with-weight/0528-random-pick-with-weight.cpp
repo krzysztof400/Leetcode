@@ -1,10 +1,9 @@
 class Solution {
 private:
     vector<int> prefix;
-    int n;
 public:
     Solution(vector<int>& w) {
-        n = w.size();
+        int n = w.size();
         prefix.resize(n);
         prefix[0] = w[0];
 
@@ -14,7 +13,7 @@ public:
     }
     
     int pickIndex() {
-        int sum = prefix[n-1];
+        int sum = prefix.back();
         int out = rand() % sum;
         auto it = lower_bound(prefix.begin(), prefix.end(), out+1);
         return it - prefix.begin();
