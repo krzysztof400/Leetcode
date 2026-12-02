@@ -15,17 +15,22 @@ public:
     vector<int> getNewsFeed(int userId) {
         vector<int> feed; // tweetId
         feed.reserve(10);
-        priority_queue<pair<pair<int, int>, int>> pq;
         unordered_map<int, int> cursor;
         
+        vector<pair<pair<int, int>, int>> cand;
         if(!tweets[userId].empty()) {
-            pq.emplace(tweets[userId].back(), userId);
+            cand.emplace_back(tweets[userId].back(), userId);
         }
         for(const auto& follo : followed[userId]) {
             if(!tweets[follo].empty()) {
-                pq.emplace(tweets[follo].back(), follo);
+                cand.emplace_back(tweets[follo].back(), follo);
             }
         }
+        priority_queue<pair<pair<int, int>, int>> pq(
+            less<pair<pair<int, int>, int>>{},
+            move(cand)
+        );
+
         for (int i = 0; i<10 && !pq.empty(); ++i) {
             const auto [tweet, uId] = pq.top();
             const auto [ts, tId] = tweet;
