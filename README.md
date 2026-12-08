@@ -22,6 +22,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | [0560-subarray-sum-equals-k](https://github.com/krzysztof400/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/krzysztof400/Leetcode/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/krzysztof400/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1801-number-of-orders-in-the-backlog](https://github.com/krzysztof400/Leetcode/tree/master/1801-number-of-orders-in-the-backlog) |
 | [2126-destroying-asteroids](https://github.com/krzysztof400/Leetcode/tree/master/2126-destroying-asteroids) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/krzysztof400/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3689-maximum-total-subarray-value-i](https://github.com/krzysztof400/Leetcode/tree/master/3689-maximum-total-subarray-value-i) |
@@ -55,6 +56,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | ------- |
 | [0412-fizz-buzz](https://github.com/krzysztof400/Leetcode/tree/master/0412-fizz-buzz) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/krzysztof400/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1801-number-of-orders-in-the-backlog](https://github.com/krzysztof400/Leetcode/tree/master/1801-number-of-orders-in-the-backlog) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/krzysztof400/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Depth-First Search
 |  |
@@ -102,6 +104,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | [0355-design-twitter](https://github.com/krzysztof400/Leetcode/tree/master/0355-design-twitter) |
 | [0743-network-delay-time](https://github.com/krzysztof400/Leetcode/tree/master/0743-network-delay-time) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/krzysztof400/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1801-number-of-orders-in-the-backlog](https://github.com/krzysztof400/Leetcode/tree/master/1801-number-of-orders-in-the-backlog) |
 | [2034-stock-price-fluctuation](https://github.com/krzysztof400/Leetcode/tree/master/2034-stock-price-fluctuation) |
 ## Data Stream
 |  |
