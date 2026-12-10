@@ -9,8 +9,10 @@ public:
         }
 
         for(const auto& operation : operations) {
-            nums[indexes[operation[0]]] = operation[1];
-            indexes[operation[1]] = indexes[operation[0]];
+            int idx = indexes[operation[0]];
+            int newNum = operation[1];
+            nums[idx] = newNum;
+            indexes[newNum] = idx;
         }
 
         return nums;
