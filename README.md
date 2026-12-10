@@ -25,6 +25,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | [1801-number-of-orders-in-the-backlog](https://github.com/krzysztof400/Leetcode/tree/master/1801-number-of-orders-in-the-backlog) |
 | [2126-destroying-asteroids](https://github.com/krzysztof400/Leetcode/tree/master/2126-destroying-asteroids) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/krzysztof400/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/krzysztof400/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3689-maximum-total-subarray-value-i](https://github.com/krzysztof400/Leetcode/tree/master/3689-maximum-total-subarray-value-i) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/krzysztof400/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Greedy
@@ -58,6 +59,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/krzysztof400/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1801-number-of-orders-in-the-backlog](https://github.com/krzysztof400/Leetcode/tree/master/1801-number-of-orders-in-the-backlog) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/krzysztof400/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/krzysztof400/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -147,6 +149,7 @@ Created with LeetHub v3 and LeetPush, you can see more on my [leetcode](https://
 | [0560-subarray-sum-equals-k](https://github.com/krzysztof400/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0981-time-based-key-value-store](https://github.com/krzysztof400/Leetcode/tree/master/0981-time-based-key-value-store) |
 | [2034-stock-price-fluctuation](https://github.com/krzysztof400/Leetcode/tree/master/2034-stock-price-fluctuation) |
+| [2295-replace-elements-in-an-array](https://github.com/krzysztof400/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
